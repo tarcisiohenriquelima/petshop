@@ -1,0 +1,112 @@
+:root {
+  --verde: #1f6f78;
+  --laranja: #f28c28;
+  --fundo: #f4fafb;
+  --texto: #1d3a3f;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  color: var(--texto);
+  background: var(--fundo);
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 16px 32px;
+  background: var(--verde);
+  color: #fff;
+}
+nav a {
+  color: #fff;
+  text-decoration: none;
+  margin-left: 20px;
+}
+nav a:hover { color: var(--laranja); }
+
+.banner {
+  text-align: center;
+  padding: 64px 16px;
+  background: #e3f1f3;
+}
+.banner h2 {
+  color: var(--verde);
+  font-size: 2rem;
+  margin: 0 0 12px;
+}
+.banner p {
+  line-height: 1.6;
+  margin: 0 0 24px;
+}
+.botao {
+  display: inline-block;
+  background: var(--laranja);
+  color: #fff;
+  padding: 12px 28px;
+  border-radius: 999px;
+  text-decoration: none;
+  font-weight: bold;
+}
+.botao:hover { background: #d9771a; }
+
+main, .precos, form {
+  max-width: 900px;
+  margin: 32px auto;
+  padding: 0 16px;
+}
+h2 { color: var(--verde); }
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 16px;
+}
+.card {
+  background: #fff;
+  border: 1px solid #cfe3e6;
+  border-radius: 12px;
+  padding: 20px;
+  transition: transform 0.2s;
+}
+.card:hover { transform: translateY(-4px); }
+.card h3 { margin-top: 0; color: var(--laranja); }
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+th, td {
+  padding: 12px;
+  text-align: left;
+}
+th { background: var(--verde); color: #fff; }
+tr:nth-child(even) { background: #e3f1f3; }
+tr:hover td { background: #fde5c8; }
+
+input, select {
+  display: block;
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 12px;
+  border: 2px solid #cfe3e6;
+  border-radius: 8px;
+  font-size: 1rem;
+}
+input:focus, select:focus { border-color: var(--verde); }
+button {
+  background: var(--laranja);
+  color: #fff;
+  border: 0;
+  padding: 12px 24px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+button:hover { background: #d9771a; }
+footer {
+  text-align: center;
+  padding: 24px;
+  background: var(--verde);
+  color: #fff;
+}
