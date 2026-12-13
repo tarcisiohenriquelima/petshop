@@ -1,7 +1,8 @@
+/* Estilizacao do projeto */
 :root {
-  --verde: #1f6f78;
+  --blue: #1f6f78;
   --laranja: #f28c28;
-  --fundo: #f4fafb;
+  --fundo: #fbf4f4;
   --texto: #1d3a3f;
 }
 * { box-sizing: border-box; }
